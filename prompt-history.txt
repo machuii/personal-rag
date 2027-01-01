@@ -1,0 +1,3 @@
+need to setup a personal rag. i have documents stored in google drive as pdfs/images. need to query with natural language. Need to use cloudflare for the solution and i also want to be able to use from mobile,laptop etc . also need feature to add new notes. the focus is on the rag part , everything else can be very basic
+
+design is approved . will implement RAG path A initially. tell me all the steps from start to finish
